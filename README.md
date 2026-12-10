@@ -50,11 +50,11 @@ re-exports them unchanged, pinned by git revision in the workspace manifest,
 and keeps no second copy of what they own:
 
 - `world::surveillance` is
-  [`surveillance-core`](https://github.com/luofang34/Surveillance): canonical
+  [`surveillance-core`](https://github.com/SokolySystems/Surveillance): canonical
   `TrafficObservation` ingress, the single-writer `SurveillanceEngine`, fused
   `TrackSnapshot`s with per-field freshness and provenance, deltas and the
   exported schema.
-- `world::airmass` is [`airmass-core`](https://github.com/luofang34/Airmass):
+- `world::airmass` is [`airmass-core`](https://github.com/SokolySystems/Airmass):
   `WeatherIngress`, the `WeatherStore` lifecycle (revisions, validity, expiry,
   source selection), typed reports and advisories, and immutable
   `WeatherSnapshotHandle`s.
