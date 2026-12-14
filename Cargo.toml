@@ -37,7 +37,7 @@ thiserror = { version = "2.0", default-features = false }
 # portable cores are named: the radio adapters and the repositories' root
 # packages reach a private sibling checkout.
 surveillance-core = { git = "https://github.com/SokolySystems/Surveillance", rev = "513b8493451c6913fa34eb7614cc887bff3092fe", default-features = false }
-airmass-core = { git = "https://github.com/SokolySystems/Airmass", rev = "fbfec00b07b8bb34d44c951b0f98a33543487537", default-features = false }
+airmass-core = { git = "https://github.com/SokolySystems/Airmass", rev = "36b154a38a8f6d1acf4526b99e74d0aa5faa4bcb", default-features = false }
 
 [workspace.lints.rust]
 unsafe_code = "forbid"
