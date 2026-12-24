@@ -110,6 +110,8 @@ let declination_rad = field.declination_rad();
 
 ## Licence
 
+Copyright (C) 2026 Fang Luo.
+
 AGPL-3.0-or-later; see [LICENSE](LICENSE). `surveillance-core` and
 `airmass-core` are MIT-licensed dependencies. The datasets keep their own
 terms, recorded in each model's provenance: the World Magnetic Model is
